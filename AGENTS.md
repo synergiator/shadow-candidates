@@ -29,7 +29,7 @@ project, select PRs, resolve conflicts, or claim upstream release authority.
   collide across projects.
 - The checksum inventory lists published assets and nothing else. Sign it with
   the release key; verify it as an anonymous consumer before calling it published.
-- Keep this repository's licence separate from upstream rights. Apache-2.0 here
+- Keep this repository's license separate from upstream rights. Apache-2.0 here
   grants nothing over upstream code or unmerged contributions.
 - Do not put a personal or work email in published artefacts. Commit and sign as
   `synergiator <1834666+synergiator@users.noreply.github.com>`.

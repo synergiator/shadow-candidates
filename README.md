@@ -36,7 +36,7 @@ attached to the matching GitHub release under the namespaced tag
 make check   # validate every candidate manifest and verify present hashes
 ```
 
-## Licence
+## License
 
 Apache License 2.0 (see [LICENSE](LICENSE)). It covers this repository's own
 content: it grants no rights to any upstream project's code, marks, or unmerged
