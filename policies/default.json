@@ -1,0 +1,12 @@
+{
+  "policy_version": "1.0",
+  "public_requires_verified_provenance": true,
+  "public_requires_verified_redistribution_rights": true,
+  "public_requires_trusted_signature": true,
+  "required_tests": ["build", "unit_tests"],
+  "allow_experimental_skipped_acceptance": false,
+  "allow_missing_optional_platforms_with_disclosure": true,
+  "require_explicit_publication_authorization": true,
+  "deny_version_digest_conflicts": true,
+  "deny_upstream_destinations": true
+}
