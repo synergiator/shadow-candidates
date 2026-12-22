@@ -1,0 +1,16 @@
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.venv/
+__pycache__/
+dist/
+build/
+out/
+snapshot/
+mirror/
+publisher.local.json
+
+# Local beads redirect to the shared sysagents ledger (machine-specific).
+.beads/
