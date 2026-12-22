@@ -1,0 +1,65 @@
+{
+  "schema_version": "1.0",
+  "upstream": {
+    "repository": "https://example.invalid/synthetic",
+    "base_commit": "1111111111111111111111111111111111111111",
+    "license": "UNVERIFIED"
+  },
+  "integration": {
+    "commit": "2222222222222222222222222222222222222222",
+    "pull_requests": [
+      {
+        "number": 1,
+        "head_commit": "3333333333333333333333333333333333333333"
+      }
+    ]
+  },
+  "source": {
+    "path": "source.txt",
+    "sha256": "fbd27532e7c90bce475ada5fffa86d188369e5171da9979abf20ae7e0687bef4",
+    "size_bytes": 57
+  },
+  "artifacts": [
+    {
+      "path": "artifact.txt",
+      "sha256": "9b0801a1b07551e0f0b39e16b5d3bcf200b2bbf4788770ff3f7bed76b68ccdf9",
+      "size_bytes": 54,
+      "platform": "generic"
+    }
+  ],
+  "build": {
+    "environment": "synthetic only",
+    "config_digest": "0000000000000000000000000000000000000000000000000000000000000000",
+    "dependency_evidence": null,
+    "provenance": null
+  },
+  "validation": {
+    "build": {
+      "status": "not_run",
+      "evidence": null,
+      "notes": "Synthetic fixture"
+    },
+    "unit_tests": {
+      "status": "not_run",
+      "evidence": null,
+      "notes": "Synthetic fixture"
+    },
+    "integration_tests": {
+      "status": "not_run",
+      "evidence": null,
+      "notes": "Synthetic fixture"
+    },
+    "acceptance_tests": {
+      "status": "not_run",
+      "evidence": null,
+      "notes": "Synthetic fixture"
+    }
+  },
+  "rights": {
+    "status": "unverified",
+    "evidence": null
+  },
+  "limitations": [
+    "Not a real integration. Never publish."
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "publication_enabled": false,
+  "publisher_name": "Synergiator",
+  "policy": "policies/default.json",
+  "targets": {
+    "local": {"directory": "./out"},
+    "github": {"repository": null, "allowed_repositories": []},
+    "terraform_filesystem": {"directory": "./mirror"}
+  },
+  "signing": {"backend": null, "expected_signer": null}
+}
