@@ -57,11 +57,15 @@ test appears to pass even though the signing key was never accepted.
 
 ## 3. Tag and publish
 
-Tags are namespaced by project, because one repository holds many candidates:
+Tags are namespaced by project, because one repository holds many candidates.
+Sign the tag (`-s`, not `-a`): a tag is signed by `git tag -s` using the same
+commit signing configuration, and GitHub reports an unsigned tag as
+`verification: unsigned`. Annotated-but-unsigned is the easy mistake; verify with
+`git verify-tag "$TAG"` before pushing.
 
 ```sh
 TAG=apache-cloudstack-terraform-provider/0.7.0-shadow.224ce17
-git tag -a "$TAG" -m "CloudStack Terraform Provider shadow candidate 0.7.0-shadow.224ce17"
+git tag -s "$TAG" -m "CloudStack Terraform Provider shadow candidate 0.7.0-shadow.224ce17"
 git push origin "$TAG"
 
 gh release create "$TAG" --repo synergiator/shadow-candidates --prerelease \

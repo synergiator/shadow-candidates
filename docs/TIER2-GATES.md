@@ -24,7 +24,7 @@ follows records what was decided, why, and what remains.
 | Key | `synergiator release signing (shadow-candidates)`, GitHub key id 1453167, fingerprint `SHA256:wNWciOZybtYluoNfalL8/zhqxlm/Ru6mYPvC30e59RM` |
 | Principal | `1834666+synergiator@users.noreply.github.com` |
 | Scope | signing only — the key cannot authenticate to GitHub (`ssh -F /dev/null … → Permission denied (publickey)`) |
-| Published | `SHA256SUMS`, `SHA256SUMS.sig`, `SHA256SUMS.allowed_signers` on each release |
+| Published | `SHA256SUMS`, `SHA256SUMS.sig`, `SHA256SUMS.allowed_signers` on each release; the release tag is signed too (`git tag -s`, GitHub `verified: true`) |
 | Verify | `ssh-keygen -Y verify -f SHA256SUMS.allowed_signers -I 1834666+synergiator@users.noreply.github.com -n file -s SHA256SUMS.sig < SHA256SUMS` |
 
 Why SSH rather than GPG: no GPG secret key exists on the build host, and
