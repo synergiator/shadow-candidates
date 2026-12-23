@@ -1,7 +1,8 @@
 # CloudStack Terraform Provider — shadow candidate 0.7.0-shadow.224ce17
 
-An unofficial integration snapshot: eight open pull requests applied to upstream
-`main`, built and tested as one tree. See
+An unofficial integration snapshot cut on 2026-12-18 at `bcd7ac3`: eight pull
+requests open at that date applied to upstream `main`, built and tested as one
+tree. See
 [the shadow candidate definition](../../../docs/SHADOW-CANDIDATE.md) for what this
 is and what it may claim.
 
@@ -92,6 +93,15 @@ sha256sum source.tar.gz   # expect 78ba8be3cc65391ed68798ddb452532e523b4a00de6ce
 Include the candidate version, the failing command or test, and whether it also
 fails on base `bcd7ac3`. That last point is what separates an integrated defect
 from a pre-existing one.
+
+## Upstream status
+
+What is open, merged or blocked upstream is tracked in
+[cloudstack-terraform-provider#366](https://github.com/apache/cloudstack-terraform-provider/issues/366).
+This snapshot is dated 2026-12-18. Since the cut: #364 and #367 merged on
+2026-12-21, #375 was closed and folded into #372, and the heads of #218, #323,
+#371 and #372 have moved; #377 is not in this snapshot. The evidence here applies
+to the head SHAs recorded in the manifest, not to the current heads.
 
 ## Status
 
