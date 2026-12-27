@@ -17,6 +17,7 @@ release authority over the upstream project.
 | Project | Candidate | Tier | Status |
 |---|---|---|---|
 | [apache/cloudstack-terraform-provider](candidates/apache-cloudstack-terraform-provider/0.7.0-shadow.224ce17/README.md) | `0.7.0-shadow.224ce17` | 2 | 8 PRs integrated; 6/6 simulator tests, 4/8 PRs also verified on a real backend |
+| [thesysdev/openui](candidates/thesysdev-openui/0.21.0-shadow.4ed2f5b/README.md) | `0.21.0-shadow.4ed2f5b` | 2 | 30 PRs integrated; 15 shadow-versioned npm tarballs; package build and package CI exit 0; npm install smoke test exit 0 |
 
 Each candidate lives at `candidates/<owner>-<repo>/<candidate-id>/`. Its manifest
 records the exact commits, hashes and test results; the built archives are

@@ -1,0 +1,321 @@
+{
+  "schema_version": "1.0",
+  "upstream": {
+    "repository": "https://github.com/thesysdev/openui",
+    "base_commit": "5b9dc3dbfb762894a98d3fa5a59c6c1405cf5070",
+    "license": "MIT"
+  },
+  "integration": {
+    "commit": "4ed2f5bf797aecc968c52e09f611cc5f7dd4215d",
+    "pull_requests": [
+      {
+        "number": 594,
+        "head_commit": "55497257f6dcf2142488c3c10e98385060b24f7d"
+      },
+      {
+        "number": 614,
+        "head_commit": "e939fb5ae8cf50462689cad2355087bb02749023"
+      },
+      {
+        "number": 687,
+        "head_commit": "8ea9edfc66785eee4afbd4a3dd2471109b342f0c"
+      },
+      {
+        "number": 710,
+        "head_commit": "c5e01aa2d3f77954f95c07938eb368e9ec6c6a2c"
+      },
+      {
+        "number": 759,
+        "head_commit": "66c071f146f157c8b82d067ed0d07929a3af9032"
+      },
+      {
+        "number": 814,
+        "head_commit": "184438dc0b4447e8e9cbc0e523505f0f1bf1c756"
+      },
+      {
+        "number": 1088,
+        "head_commit": "b31492e7ae857b855e1d9ce079868cca91d9ef50"
+      },
+      {
+        "number": 1124,
+        "head_commit": "85d2b3134295b942a27768a4ecb1033fd29e8fe3"
+      },
+      {
+        "number": 1251,
+        "head_commit": "cfc165fc867e2914e589672cbc24787b85fae02e"
+      },
+      {
+        "number": 1299,
+        "head_commit": "62de9c1aaf86c3f6780c0a5b8af3c3b6a3ae25ef"
+      },
+      {
+        "number": 1335,
+        "head_commit": "67b705952d2101594958ebc927e2061f79102d39"
+      },
+      {
+        "number": 1392,
+        "head_commit": "21e6520b6295d201dbad42f606114739e8139b17"
+      },
+      {
+        "number": 1451,
+        "head_commit": "90c01c9f9bc2ad087f23731725be25c7a2707e07"
+      },
+      {
+        "number": 1548,
+        "head_commit": "e58ce49302b19d599546a2f2af1ab52505208ef0"
+      },
+      {
+        "number": 1576,
+        "head_commit": "2e18c8247a0e941b15a7baaee763ed7a39eb55ed"
+      },
+      {
+        "number": 1577,
+        "head_commit": "0bcef3f62bda03a870a573773cf35b9e7f20fab9"
+      },
+      {
+        "number": 1661,
+        "head_commit": "b13742b6cc84987e1c01586b75ef971ba5619eef"
+      },
+      {
+        "number": 1670,
+        "head_commit": "f93aad9c9b0bb2eefd034dfc7ef3cf2b9d304583"
+      },
+      {
+        "number": 1764,
+        "head_commit": "bcbfdebb37e858d9506a8be40d1e3c3e2f34845e"
+      },
+      {
+        "number": 1779,
+        "head_commit": "523f87accda6d2162af8b0bd9a590409cf0d4e60"
+      },
+      {
+        "number": 1780,
+        "head_commit": "54de9743cd7c309f113e600fe40aa73bc6fcc62b"
+      },
+      {
+        "number": 1845,
+        "head_commit": "43f78732559d0a21daee20ddfe44d5393577f166"
+      },
+      {
+        "number": 1873,
+        "head_commit": "b545adc592af083d87d39626ab2f9a9cb8048284"
+      },
+      {
+        "number": 1900,
+        "head_commit": "0806571655d456fd821bd4989428fbc52f4f68c9"
+      },
+      {
+        "number": 2063,
+        "head_commit": "e92b337309ca5659fd6a2813aef9a96b79cd310c"
+      },
+      {
+        "number": 2067,
+        "head_commit": "bc37a3687f12e955880035ece312724d09999030"
+      },
+      {
+        "number": 2070,
+        "head_commit": "bc09abb98d18bcaf160dbb516c5c28dccc862cb8"
+      },
+      {
+        "number": 2079,
+        "head_commit": "f2ebee2e896d2c1d526c9e37b7f6b51cf068201a"
+      },
+      {
+        "number": 2083,
+        "head_commit": "ee36852e940da7fe1619f32827fbbc1e8f6d4fd5"
+      },
+      {
+        "number": 2103,
+        "head_commit": "d2fb8245f10250c40ae58e51264e6d49fc4f7d4f"
+      }
+    ]
+  },
+  "source": {
+    "path": "sources/openui-rc30-source.tar.gz",
+    "sha256": "26af8878a28ec80c6ccb34905043e3a41fcc7224769df50ac8a17dd1527a21ae",
+    "size_bytes": 34901653
+  },
+  "artifacts": [
+    {
+      "path": "openuidev-a2ui-0.5.1-shadow.4ed2f5b.0.tgz",
+      "sha256": "cc5198c1d4557bc83c7ca318fcf2ea2ae2640d9ed0949bfa39ab0106a543305e",
+      "size_bytes": 55269,
+      "platform": "npm-tarball-javascript",
+      "distribution": "release",
+      "url": "https://github.com/synergiator/shadow-candidates/releases/download/thesysdev-openui/0.21.0-shadow.4ed2f5b/openuidev-a2ui-0.5.1-shadow.4ed2f5b.0.tgz"
+    },
+    {
+      "path": "openuidev-angular-lang-1.3.3-shadow.4ed2f5b.0.tgz",
+      "sha256": "f8ff8b8f2cb0f14a2c5203c16caa3f5831eaa734e642395f00ce5be8bd6e4559",
+      "size_bytes": 58682,
+      "platform": "npm-tarball-javascript",
+      "distribution": "release",
+      "url": "https://github.com/synergiator/shadow-candidates/releases/download/thesysdev-openui/0.21.0-shadow.4ed2f5b/openuidev-angular-lang-1.3.3-shadow.4ed2f5b.0.tgz"
+    },
+    {
+      "path": "openuidev-assistant-ui-0.2.3-shadow.4ed2f5b.0.tgz",
+      "sha256": "3f5ed56f53445a6508b7ff0215af1a924a0c5045a634f58b5f43df0b29f97beb",
+      "size_bytes": 17540,
+      "platform": "npm-tarball-javascript",
+      "distribution": "release",
+      "url": "https://github.com/synergiator/shadow-candidates/releases/download/thesysdev-openui/0.21.0-shadow.4ed2f5b/openuidev-assistant-ui-0.2.3-shadow.4ed2f5b.0.tgz"
+    },
+    {
+      "path": "openuidev-browser-bundle-0.2.5-shadow.4ed2f5b.0.tgz",
+      "sha256": "0a815c92c42db3462689d52a183dcde69604f9fa3aadb7f4f3361e685929c9ca",
+      "size_bytes": 953490,
+      "platform": "npm-tarball-javascript",
+      "distribution": "release",
+      "url": "https://github.com/synergiator/shadow-candidates/releases/download/thesysdev-openui/0.21.0-shadow.4ed2f5b/openuidev-browser-bundle-0.2.5-shadow.4ed2f5b.0.tgz"
+    },
+    {
+      "path": "openuidev-channels-0.3.1-shadow.4ed2f5b.0.tgz",
+      "sha256": "ad0b62475b09f7c54c25c24f6920e7e07d6e335896bead6a3a83c60ea15c4f11",
+      "size_bytes": 243235,
+      "platform": "npm-tarball-javascript",
+      "distribution": "release",
+      "url": "https://github.com/synergiator/shadow-candidates/releases/download/thesysdev-openui/0.21.0-shadow.4ed2f5b/openuidev-channels-0.3.1-shadow.4ed2f5b.0.tgz"
+    },
+    {
+      "path": "openuidev-cli-0.6.7-shadow.4ed2f5b.0.tgz",
+      "sha256": "c15f9d7b630eff706cc81479b3b28d68d96808f69fd57cc4710c6b94ea5d68f6",
+      "size_bytes": 459726,
+      "platform": "npm-tarball-javascript",
+      "distribution": "release",
+      "url": "https://github.com/synergiator/shadow-candidates/releases/download/thesysdev-openui/0.21.0-shadow.4ed2f5b/openuidev-cli-0.6.7-shadow.4ed2f5b.0.tgz"
+    },
+    {
+      "path": "openuidev-dashboard-library-1.2.2-shadow.4ed2f5b.0.tgz",
+      "sha256": "d0d50cae57000714957fbc414064bef7a6f945401926275ce6158f2fa943fb51",
+      "size_bytes": 711543,
+      "platform": "npm-tarball-javascript",
+      "distribution": "release",
+      "url": "https://github.com/synergiator/shadow-candidates/releases/download/thesysdev-openui/0.21.0-shadow.4ed2f5b/openuidev-dashboard-library-1.2.2-shadow.4ed2f5b.0.tgz"
+    },
+    {
+      "path": "openuidev-intelligent-ui-library-0.0.8-shadow.4ed2f5b.0.tgz",
+      "sha256": "1201df51e43ad180e2fe6582ebaf955a7254adf75bff50719a6a31030ab5895b",
+      "size_bytes": 448108,
+      "platform": "npm-tarball-javascript",
+      "distribution": "release",
+      "url": "https://github.com/synergiator/shadow-candidates/releases/download/thesysdev-openui/0.21.0-shadow.4ed2f5b/openuidev-intelligent-ui-library-0.0.8-shadow.4ed2f5b.0.tgz"
+    },
+    {
+      "path": "openuidev-lang-core-1.4.3-shadow.4ed2f5b.0.tgz",
+      "sha256": "bb418e743ef0a482ad0d6e4ce8851c5eace597e10cc3d74d1ed72fa6090fbb20",
+      "size_bytes": 489586,
+      "platform": "npm-tarball-javascript",
+      "distribution": "release",
+      "url": "https://github.com/synergiator/shadow-candidates/releases/download/thesysdev-openui/0.21.0-shadow.4ed2f5b/openuidev-lang-core-1.4.3-shadow.4ed2f5b.0.tgz"
+    },
+    {
+      "path": "openuidev-react-headless-0.21.0-shadow.4ed2f5b.0.tgz",
+      "sha256": "b9b6267bd7d12f84d121ee2e57d5b8bbcbff6ce2783b4d81087ecce7960b17ad",
+      "size_bytes": 272964,
+      "platform": "npm-tarball-javascript",
+      "distribution": "release",
+      "url": "https://github.com/synergiator/shadow-candidates/releases/download/thesysdev-openui/0.21.0-shadow.4ed2f5b/openuidev-react-headless-0.21.0-shadow.4ed2f5b.0.tgz"
+    },
+    {
+      "path": "openuidev-react-lang-1.4.3-shadow.4ed2f5b.0.tgz",
+      "sha256": "e774aad26d938f3de564fb8baa71b4d3155b46953a9e63467d26cc694a8baab9",
+      "size_bytes": 216668,
+      "platform": "npm-tarball-javascript",
+      "distribution": "release",
+      "url": "https://github.com/synergiator/shadow-candidates/releases/download/thesysdev-openui/0.21.0-shadow.4ed2f5b/openuidev-react-lang-1.4.3-shadow.4ed2f5b.0.tgz"
+    },
+    {
+      "path": "openuidev-react-ui-0.21.0-shadow.4ed2f5b.0.tgz",
+      "sha256": "83da9f1ed9f703fd01922e049061476a0459f355784b43b0a27bb616c6203add",
+      "size_bytes": 3631016,
+      "platform": "npm-tarball-javascript",
+      "distribution": "release",
+      "url": "https://github.com/synergiator/shadow-candidates/releases/download/thesysdev-openui/0.21.0-shadow.4ed2f5b/openuidev-react-ui-0.21.0-shadow.4ed2f5b.0.tgz"
+    },
+    {
+      "path": "openuidev-server-0.9.5-shadow.4ed2f5b.0.tgz",
+      "sha256": "e3a9e5489b7d6f120db6b40297608e6cdc32e960804d9de352851175f81065da",
+      "size_bytes": 157192,
+      "platform": "npm-tarball-javascript",
+      "distribution": "release",
+      "url": "https://github.com/synergiator/shadow-candidates/releases/download/thesysdev-openui/0.21.0-shadow.4ed2f5b/openuidev-server-0.9.5-shadow.4ed2f5b.0.tgz"
+    },
+    {
+      "path": "openuidev-svelte-lang-1.3.3-shadow.4ed2f5b.0.tgz",
+      "sha256": "5666dc0cfe1bb18279679f2580b68c2e2e2fe8a982c7c432e3fe11592635e9a1",
+      "size_bytes": 25238,
+      "platform": "npm-tarball-javascript",
+      "distribution": "release",
+      "url": "https://github.com/synergiator/shadow-candidates/releases/download/thesysdev-openui/0.21.0-shadow.4ed2f5b/openuidev-svelte-lang-1.3.3-shadow.4ed2f5b.0.tgz"
+    },
+    {
+      "path": "openuidev-vue-lang-1.3.3-shadow.4ed2f5b.0.tgz",
+      "sha256": "4295efa0da4a57301e198520065d637a0e17360c3453acfc5480846cec16fb0e",
+      "size_bytes": 21862,
+      "platform": "npm-tarball-javascript",
+      "distribution": "release",
+      "url": "https://github.com/synergiator/shadow-candidates/releases/download/thesysdev-openui/0.21.0-shadow.4ed2f5b/openuidev-vue-lang-1.3.3-shadow.4ed2f5b.0.tgz"
+    }
+  ],
+  "build": {
+    "environment": "linux/arm64 Debian 12 bookworm container (openui-shadow-node24:local); Node v24.24.0; npm 11.21.3; pnpm 10.33.0; built from published source archive + openui-shadow-build-inputs.patch",
+    "config_digest": "eee45c67e3fd76d6d9797778c9ab5f584d5a601cc25d5f985a986219725dba91",
+    "dependency_evidence": {
+      "path": "sources/pnpm-lock.shadow.yaml",
+      "sha256": "138e810656f81548aeef51586385af9cf1f7d3b800f1e06a5a1334aa02386ffa",
+      "size_bytes": 877038
+    },
+    "provenance": {
+      "path": "sources/openui-shadow-build-inputs.patch",
+      "sha256": "079fdde07b3368cc59f248c55e95d2cf19a4b663d8c5c136b10f6cfc3238ff6a",
+      "size_bytes": 37874
+    }
+  },
+  "validation": {
+    "build": {
+      "status": "passed",
+      "evidence": null,
+      "notes": "pnpm install --frozen-lockfile exit 0; pnpm run build:packages exit 0 from the published source archive + build-input patch in Node 24.24.0 / pnpm 10.33.0 container. 15 shadow-versioned public packages packed; each tarball contains LICENSE and no .node/.wasm/shared object files."
+    },
+    "unit_tests": {
+      "status": "passed",
+      "evidence": null,
+      "notes": "pnpm --filter './packages/**' --workspace-concurrency=1 run ci exit 0 for 20 of 21 public packages (react-components has no ci script, build only). Summed vitest output: 1,880 passed, 8 skipped; the 8 skips are pre-existing it.skip cases in packages/react-ui/src/cloud/CloudArtifact/__tests__/SourcesPopover.test.tsx also skipped at base 5b9dc3d. Some ci scripts only run lint/format, not tests; see ACCEPTANCE-EVIDENCE.md. This is package CI, not an end-to-end or consumer acceptance suite."
+    },
+    "integration_tests": {
+      "status": "not_run",
+      "evidence": null,
+      "notes": "No upstream end-to-end/integration suite was run. Dependency smoke test: npm install of all 15 tarballs together exited 0 in Node 24 container and Node 22 host (412 packages, no ERESOLVE), but npm nested stable @openuidev/react-lang@1.4.2 and @openuidev/lang-core@1.4.2 under @openuidev/devtools@0.3.2 alongside the top-level shadow packages; see limitations."
+    },
+    "acceptance_tests": {
+      "status": "not_run",
+      "evidence": {
+        "path": "ACCEPTANCE-EVIDENCE.md",
+        "sha256": "4d23cdcd2307ec7309849cdd6b92ffcd5b9fd89ca96e36cb2cc254e9b8afdf82",
+        "size_bytes": 3539
+      },
+      "notes": "No consumer acceptance run was performed. The recorded measurement is the source-archive build/CI run plus npm install smoke test of all 15 tarballs; native Kotlin/Swift and Python packages were not built or tested."
+    }
+  },
+  "rights": {
+    "status": "unverified",
+    "evidence": null
+  },
+  "limitations": [
+    "Unsigned upstream tarballs: the 15 tarballs carry no upstream or npm registry signature. SHA256SUMS is SSH-signed with the publisher's dedicated GitHub-registered signing key (SHA256SUMS.sig and SHA256SUMS.allowed_signers); the tarballs are unsigned by upstream and by the publisher.",
+    "Redistribution rights are unverified. Only 2 of the 30 integrated PRs (#1764, #1780) are authored by synergiator; 28 are third-party open contributions, including 5 by devin-ai-integration[bot] and 1 by thesys-pr-creator[bot]. No NOTICE file exists at the integrated revision; the repository root LICENSE is MIT.",
+    "Independent and unofficial. This is not a thesysdev/OpenUI release, release candidate, or endorsement, and it carries no upstream release authority.",
+    "No npm registry publication: nothing is published to npm. The 15 tarballs are GitHub prerelease assets only and cannot be pulled transitively by package name. Package versions carry the local prerelease suffix -shadow.4ed2f5b.0.",
+    "Only 15 of the 21 public npm packages were shadow-versioned and packed. Six public packages remain at stable versions (devtools 0.3.2, langchain 0.0.3, observability 0.0.4, observability-cloud 0.0.3, react-components 0.0.9, react-email 0.4.0) and are not release tarballs; installing the 15 tarballs resolves required stable dependencies from the public npm registry.",
+    "Nested stable duplicates on npm install: npm (Node 24 container and Node 22 host) installed all 15 tarballs and exited 0 (412 packages, no ERESOLVE), but the unchanged stable @openuidev/devtools@0.3.2 declares an optional peer @openuidev/react-lang >=1.0.0 <2.0.0 without prerelease allowance, so npm installed nested stable @openuidev/react-lang@1.4.2 and @openuidev/lang-core@1.4.2 under devtools alongside the top-level shadow 1.4.3 packages. The resulting dependency tree is duplicated, not a flat set of exclusively shadow packages.",
+    "Peer-window checker incompatibility: packages/a2ui, packages/assistant-ui and packages/react-ui were patched to OR-style peer windows so all 15 tarballs install together. The repository's scripts/verify-peer-windows.mjs supports only whitespace-separated single comparators and exits 1 on this patch (unsupported comparator \"||\"). pnpm run release:publish was not run; npm install of all 15 tarballs succeeded instead.",
+    "Shadow patch scope: sources/openui-shadow-build-inputs.patch includes changeset pre-mode versioning, OR-range peer-window changes and the regenerated lockfile, not only version bumps. node scripts/sync-python-version.mjs --check rejects the shadow Python version and was not run.",
+    "Python package omitted: packages/py-server (private npm package openui-server, package.json bumped by shadow versioning to 0.9.5-shadow.4ed2f5b.0) keeps pyproject.toml and uv.lock at 0.9.4 and was not built, tested for release or published; the Python 3.11+ uv build/test gate was not run.",
+    "Native Kotlin/Swift packages omitted: packages/kotlin, packages/kotlin-lang, packages/swift-lang, packages/libraries/intelligent-ui-kotlin and packages/libraries/intelligent-ui-swift were not built, tested or published. No native binaries or libraries are included in this candidate.",
+    "Source archive excludes docs/public (564 media files, 182330973 bytes) to keep the archive manageable; code, packages, specs, templates, examples, scripts, changesets and the rest of the tree are present. The full tree is reproducible from RC commit 4ed2f5bf797aecc968c52e09f611cc5f7dd4215d; git archive with ':(exclude)docs/public' reproduced sha256 26af8878a28ec80c6ccb34905043e3a41fcc7224769df50ac8a17dd1527a21ae twice.",
+    "Tarball bytes are not fully reproducible across pnpm pack invocations: re-packing from the same verified source produced the same file list and semantically equal package.json but different tarball hashes for @openuidev/assistant-ui and @openuidev/react-lang due to dependency key ordering. The hashes recorded here are authoritative for the published tarballs; rebuilding may produce different bytes with equivalent content.",
+    "Restricted test scope: package CI ran 20 of 21 public ci scripts; @openuidev/react-components has no ci script (build only). react-ui reported 8 skipped tests (722 total: 714 passed, 8 skipped) from pre-existing it.skip cases in SourcesPopover.test.tsx also skipped at base 5b9dc3d. Several packages' ci scripts only lint/format (cli, devtools, observability, observability-cloud, a2ui, dashboard-library, react-headless, react-email, browser-bundle) and have no test step in ci. No browser, Playwright, Python, Kotlin/Swift or consumer-project tests were run.",
+    "Node compatibility caveat: the workspace pins .node-version 24.22.1 and the build used Node 24.24.0, pnpm 10.33.0. The host npm smoke test on Node 22.22.1 / npm 10.9.4 emitted EBADENGINE warnings for Angular packages requiring Node ^22.22.3, ^24.15.0 or >=26.0.0; all 15 tarballs still installed.",
+    "Snapshot scope: the snapshot contains the 30 PRs recorded in the RC commit, not every open PR. Eight other PRs were excluded for pnpm-lock.yaml or changeset conflicts (#642, #684, #685, #933, #1289, #1578, #1759, #2078) and three without a build check-run (#1760, #1765, #1778). Evidence applies to the recorded head SHAs, not to later heads."
+  ]
+}
